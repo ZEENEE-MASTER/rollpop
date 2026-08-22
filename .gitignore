@@ -1,0 +1,9 @@
+# Generated / transient
+build/
+DerivedData/
+*.xcodeproj
+xcuserdata/
+*.xcuserstate
+.DS_Store
+*.ipa
+Payload/
